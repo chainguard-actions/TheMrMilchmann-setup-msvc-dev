@@ -4,8 +4,13 @@
   "version": "v4.1.1",
   "commit_sha": "b01428496a7be6ea8716337c299ffccc9fadc0c8",
   "url": "https://github.com/TheMrMilchmann/setup-msvc-dev",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/TheMrMilchmann/setup-msvc-dev/v4.1.1/sha256-e7b6fd5d165699001faaa787fa4fe2a53ea35b4801dabd20fbaaba4ff6cc087d.tar.gz",
+    "sha256": "e7b6fd5d165699001faaa787fa4fe2a53ea35b4801dabd20fbaaba4ff6cc087d",
+    "size_bytes": 267271
+  }
 }
